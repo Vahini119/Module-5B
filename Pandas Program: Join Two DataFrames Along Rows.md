@@ -1,25 +1,33 @@
-# 🧪 Pandas Program: Join Two DataFrames Along Rows
+# File Handling in Python: Count Lines Not Starting with 'T'
 
-## 🎯 AIM
+## 🎯 Aim
+To write a Python program that counts the number of lines in a text file `story.txt` that do **not** start with the alphabet `'T'`.
 
-To write a Python program using Pandas to **join two DataFrames along rows** (row-wise concatenation) and assign all data to a new DataFrame.
+## 🧠 Algorithm
+1. Open the file `story.txt` in **read mode**.
+2. Initialize a counter `count` to zero.
+3. Iterate through each line of the file:
+   - Check if the first character of the line is **not** `'T'`.
+   - If the line does not start with `'T'`, increment the `count` by 1.
+4. After processing all lines, print the `count` value, which represents the number of lines that do not start with `'T'`.
 
----
+## 🧾 Program
+```python
+f = open("story.txt", "r")
 
-## 🧠 ALGORITHM
+count = 0
 
-1. **Import Libraries**: Import the `pandas` library.
-2. **Create First DataFrame**: Use a dictionary to create `student_data1`.
-3. **Create Second DataFrame**: Use another dictionary to create `student_data2`.
-4. **Concatenate DataFrames**: Use `pd.concat()` with `axis=0` to concatenate both DataFrames row-wise.
-5. **Display Result**: Print the new combined DataFrame.
+for line in f:
+    if not line.startswith('T'):
+        count += 1
 
----
+print(count)
 
-## 💻 Program
-
-Add code here
-
+f.close()
+```
 ## Output
+<img width="1917" height="1020" alt="M4-5" src="https://github.com/user-attachments/assets/3da1d571-4614-4ecd-842a-b9eb1b7f0de2" />
 
 ## Result
+successfully solved
+
