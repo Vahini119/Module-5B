@@ -1,24 +1,28 @@
-# Pandas Program: Create and Display a DataFrame with Custom Index Labels
+# Exception Handling in Python: Avoiding Index Errors
 
 ## 🎯 Aim
-
-To create and display a **DataFrame** using the **Pandas** library in Python from a given dictionary, and apply specific index labels to the rows.
-
----
+To write a Python program that handles an **IndexError** when trying to access an element beyond the available range of a list.
 
 ## 🧠 Algorithm
+1. Define a list `list1` with some integer elements.
+2. Use a **try-except** block:
+   - In the `try` block, attempt to access an index that is out of range (e.g., `list1[5]`).
+   - In the `except` block, catch the error and print a custom message `"You're out of list range"`.
+3. Print the result based on whether the index access succeeds or fails.
 
-1. **Import Libraries**: Import the required libraries – `pandas` and `numpy`.
-2. **Create Dictionary**: Define a dictionary `exam_data` with keys: `'name'`, `'score'`, `'attempts'`, and `'qualify'`.
-3. **Index Labels**: Create a list of custom index labels called `labels`.
-4. **Create DataFrame**: Use `pd.DataFrame()` to create the DataFrame by passing the dictionary and index labels.
-5. **Display Output**: Display the DataFrame using `print()` or by simply calling the DataFrame variable.
+## 🧾 Program
+```python
+list1 = [10, 20, 30, 40, 50]
 
----
-
-## 💻 Program
-Add code here
+try:
+    print(list1[5])
+except IndexError:
+    print("You're out of list range")
+```
 
 ## Output
+<img width="1917" height="1021" alt="M4-4" src="https://github.com/user-attachments/assets/1f81edaf-8fc3-47b1-9dcc-83a7ff96165d" />
 
 ## Result
+successfully solved
+
