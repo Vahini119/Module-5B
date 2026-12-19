@@ -1,28 +1,49 @@
-# Exception Handling in Python: Avoiding Index Errors
+# 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
+
+This Python program demonstrates how to sort a dictionary:
+- Alphabetically by keys
+- Alphabetically by values
+
+---
 
 ## 🎯 Aim
-To write a Python program that handles an **IndexError** when trying to access an element beyond the available range of a list.
+
+To write a Python program that sorts a dictionary's:
+- Keys in alphabetical order
+- Values in alphabetical order
+
+---
 
 ## 🧠 Algorithm
-1. Define a list `list1` with some integer elements.
-2. Use a **try-except** block:
-   - In the `try` block, attempt to access an index that is out of range (e.g., `list1[5]`).
-   - In the `except` block, catch the error and print a custom message `"You're out of list range"`.
-3. Print the result based on whether the index access succeeds or fails.
 
-## 🧾 Program
+1. **Start the program.**
+2. **Define** a dictionary with key-value pairs.
+3. **Sort by Keys**:
+   - Use `sorted(dictionary.items())`
+   - Convert the result to a dictionary using `dict()`
+4. **Sort by Values**:
+   - Use `sorted(dictionary.items(), key=lambda item: item[1])`
+   - Convert the result to a dictionary using `dict()`
+5. **Display** the original and sorted dictionaries.
+6. **End the program.**
+
+---
+
+## 🧪Program
 ```python
-list1 = [10, 20, 30, 40, 50]
+d = {'b': 'orange', 'a': 'apple', 'c': 'banana'}
 
-try:
-    print(list1[5])
-except IndexError:
-    print("You're out of list range")
+sort_keys = dict(sorted(d.items()))
+sort_values = dict(sorted(d.items(), key=lambda item: item[1]))
+
+print(sort_keys)
+print(sort_values)
 ```
+## Sample Output
 
-## Output
-<img width="1917" height="1021" alt="M4-4" src="https://github.com/user-attachments/assets/1f81edaf-8fc3-47b1-9dcc-83a7ff96165d" />
+<img width="1917" height="1015" alt="M4-3" src="https://github.com/user-attachments/assets/f37fcd72-33e4-4d2f-9360-69296687fade" />
 
 ## Result
 successfully solved
+
 
